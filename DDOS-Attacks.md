@@ -13,3 +13,5 @@ SSDP Amplification Technique Spike
 Recently, SSDP amplification attacks have become more common. These attacks exploit internet-connected devices, like smart TVs and routers, to send overwhelming amounts of traffic to the target. This method has grown by 4,000% in 2024.
 
 These attacks highlight the importance of robust cybersecurity measures and staying ahead of emerging threats. DDoS protection services, such as those offered by companies like Cloudflare, are increasingly vital for mitigating these risks.
+
+### How is it performed?
